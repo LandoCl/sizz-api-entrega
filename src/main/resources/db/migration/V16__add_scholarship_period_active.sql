@@ -1,0 +1,1 @@
+ALTER TABLE scholarship_period ADD COLUMN active BOOLEAN NOT NULL DEFAULT TRUE;
